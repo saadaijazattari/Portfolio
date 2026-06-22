@@ -1,26 +1,50 @@
 @import "tailwindcss";
+/* app/globals.css mein ye code add karein */
+html {
+  scroll-behavior: smooth;
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* 1. Background colors */
+  --background: #030303;      /* Pure Deep Black */
+  --card-bg: #0A0A0A;        /* Slightly lighter for cards */
+  
+  /* 2. Text colors */
+  --foreground: #F8FAFC;      /* Crisp White for main text */
+  --text-muted: #94A3B8;      /* Muted Slate for paragraphs */
+  
+  /* 3. Theme colors */
+  --primary: #4FEFFF;         /* Your Neon Blue */
+  --primary-glow: rgba(79, 239, 255, 0.15);
+  
+  /* 4. Border color */
+  --border: rgba(255, 255, 255, 0.08);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card-bg);
+  --color-muted: var(--text-muted);
+  --color-primary: var(--primary);
+  --color-border: var(--border);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Modern clean fonts */
+  font-family: 'Inter', system-ui, sans-serif; 
+  margin: 0;
 }
+
+
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
