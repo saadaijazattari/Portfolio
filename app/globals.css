@@ -1,23 +1,18 @@
 @import "tailwindcss";
-/* app/globals.css mein ye code add karein */
 html {
   scroll-behavior: smooth;
 }
 
 :root {
-  /* 1. Background colors */
-  --background: #030303;      /* Pure Deep Black */
-  --card-bg: #0A0A0A;        /* Slightly lighter for cards */
+  --background: #030303;      
+  --card-bg: #0A0A0A;        
   
-  /* 2. Text colors */
-  --foreground: #F8FAFC;      /* Crisp White for main text */
-  --text-muted: #94A3B8;      /* Muted Slate for paragraphs */
+  --foreground: #F8FAFC;     
+  --text-muted: #94A3B8;      
   
-  /* 3. Theme colors */
-  --primary: #4FEFFF;         /* Your Neon Blue */
+  --primary: #4FEFFF;        
   --primary-glow: rgba(79, 239, 255, 0.15);
   
-  /* 4. Border color */
   --border: rgba(255, 255, 255, 0.08);
 }
 
@@ -33,7 +28,6 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  /* Modern clean fonts */
   font-family: 'Inter', system-ui, sans-serif; 
   margin: 0;
 }

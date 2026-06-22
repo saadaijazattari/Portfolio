@@ -58,7 +58,6 @@ const About = () => {
   return (
     <section id="about" className="py-28 relative overflow-hidden bg-background">
       
-      {/* 1. Bio Section */}
       <motion.div 
         className="max-w-5xl mx-auto px-6 mb-24"
         variants={containerVariants}
@@ -103,7 +102,6 @@ const About = () => {
         </div>
       </motion.div>
 
-      {/* 2. Technical Stack Section */}
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -114,7 +112,6 @@ const About = () => {
         <h3 className="text-sm uppercase tracking-[0.3em] text-muted font-medium mb-4">My Digital Toolbox</h3>
       </motion.div>
 
-      {/* 3. Infinite Floating Grid (Animation preserved) */}
       <div className="flex flex-col gap-4 [mask-image:linear-gradient(to_right,transparent,black_15%,black_85%,transparent)]"> 
         {skillRows.map((row, rowIndex) => (
           <div key={rowIndex} className="flex overflow-hidden">

@@ -85,9 +85,7 @@ const Contact = () => {
               </p>
             </motion.div>
 
-            {/* CONTACT LINKS */}
             <motion.div variants={itemVariants} className="space-y-4">
-              {/* Email */}
               <div className="flex items-center gap-4 text-muted group w-fit">
                 <div className="p-3 bg-white/5 rounded-xl border border-white/5">
                   <Mail size={20} className="text-primary" />
@@ -95,7 +93,6 @@ const Contact = () => {
                 <span className="text-lg font-medium">saad.aijaz1234@gmail.com</span>
               </div>
 
-              {/* WhatsApp Link */}
               <motion.a 
                 whileHover={{ x: 10 }}
                 href="https://wa.me/923238808608" 
@@ -110,7 +107,6 @@ const Contact = () => {
               </motion.a>
             </motion.div>
 
-            {/* Socials */}
             <motion.div variants={itemVariants} className="flex gap-6 pt-6">
               {[
                 { icon: <FaLinkedinIn size={24} />, link: "https://www.linkedin.com/in/saad-aijaz-a270ba371/" },

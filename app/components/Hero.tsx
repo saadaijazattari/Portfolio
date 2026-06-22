@@ -23,7 +23,6 @@ const Hero = () => {
 
   return (
     <section id="home" className="relative min-h-[90vh] flex items-center justify-center pt-20 overflow-hidden">
-      {/* Background Glow Effect (Optional but looks great) */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/10 blur-[120px] rounded-full -z-10" />
 
       <motion.div 
@@ -33,7 +32,6 @@ const Hero = () => {
         className="flex flex-col gap-6 items-center max-w-3xl px-6 text-center"
       >
         
-        {/* 1. Small Badge */}
         <motion.div 
           variants={fadeInUp}
           className="flex items-center gap-2 px-3 py-1 rounded-full border border-border bg-card/50 backdrop-blur-sm"
@@ -45,7 +43,6 @@ const Hero = () => {
           <span className="text-[10px] uppercase tracking-widest text-muted font-medium">Available for work</span>
         </motion.div>
 
-        {/* 2. Main Heading */}
         <motion.h1 
           variants={fadeInUp}
           className="text-5xl md:text-7xl font-bold tracking-tighter text-foreground"
@@ -53,7 +50,6 @@ const Hero = () => {
           Saad <span className="text-primary inline-block">Aijaz</span>
         </motion.h1>
 
-        {/* 3. Sub-text */}
         <motion.p 
           variants={fadeInUp}
           className="text-base md:text-lg text-muted leading-relaxed max-w-2xl"
@@ -63,7 +59,6 @@ const Hero = () => {
           Turning complex problems into elegant, scalable code.
         </motion.p>
 
-        {/* 4. Actions & Socials */}
         <motion.div 
           variants={fadeInUp}
           className="flex flex-wrap items-center justify-center gap-5 mt-4"
@@ -86,10 +81,8 @@ const Hero = () => {
             Get in Touch
           </MotionLink>
 
-          {/* Vertical Divider */}
           <div className="hidden sm:block w-[1px] h-8 bg-border"></div>
 
-          {/* Social Icons */}
           <div className="flex gap-4 items-center">
             <motion.a 
             target="_blank"           

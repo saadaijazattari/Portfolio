@@ -59,12 +59,10 @@ const Projects = () => {
 
   return (
     <section id="work" className="py-24 px-6 bg-background relative overflow-hidden">
-      {/* Background decoration */}
       <div className="absolute top-1/2 left-0 w-64 h-64 bg-primary/5 blur-[120px] rounded-full -z-10" />
 
       <div className="max-w-6xl mx-auto">
         
-        {/* Section Header Animation */}
         <motion.div 
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -78,7 +76,6 @@ const Projects = () => {
           </h2>
         </motion.div>
 
-        {/* Professional Grid */}
         <motion.div 
           variants={containerVariants}
           initial="hidden"
@@ -96,7 +93,6 @@ const Projects = () => {
               }}
               className="group relative bg-card/40 border border-border/50 rounded-[2.5rem] p-8 md:p-10 hover:border-primary/30 transition-all duration-500"
             >
-              {/* Animated Glow Border */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[2.5rem]" />
 
               <div className="relative z-10 flex flex-col h-full justify-between">
@@ -139,7 +135,6 @@ const Projects = () => {
                   </p>
                 </div>
 
-                {/* Tech Badges with hover effect */}
                 <div className="flex flex-wrap gap-2">
                   {project.tech.map((t) => (
                     <motion.span 

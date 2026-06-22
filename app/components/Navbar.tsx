@@ -36,7 +36,6 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         
-        {/* Logo */}
         <motion.div 
           whileHover={{ scale: 1.05 }}
           className="text-xl md:text-2xl font-bold tracking-tighter cursor-pointer"
@@ -46,7 +45,6 @@ const Navbar = () => {
           <span className="text-white"> /&gt;</span>
         </motion.div>
 
-        {/* Navigation Links using Next.js Link */}
         <div className="hidden md:flex items-center gap-8">
           {['Home', 'About', 'Work', 'Contact'].map((item) => (
             <Link 
@@ -59,14 +57,12 @@ const Navbar = () => {
                 whileHover={{ y: -2 }}
               >
                 {item}
-                {/* Animated Underline */}
                 <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-[#4fefff] transition-all duration-300 group-hover:w-full"></span>
               </motion.span>
             </Link>
           ))}
         </div>
 
-        {/* CTA Button */}
         <MotionLink
         href="#contact"
           whileHover={{ 
